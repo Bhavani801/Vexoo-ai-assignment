@@ -1,0 +1,15 @@
+Vexoo Labs AI Engineer Assignment
+
+Document Ingestion:
+Implemented a sliding window approach with overlap to preserve context. Each chunk is converted into a knowledge pyramid with four layers: raw text, summary, category, and keywords. Retrieval is done using simple similarity across all layers.
+
+GSM8K Training:
+Implemented a simplified reasoning model with training and evaluation. Accuracy is used as the evaluation metric. This simulates the behavior of a real fine-tuned model.
+
+Design Decisions:
+Used simple methods to focus on structure and modularity. Each component is independent and can be replaced with advanced techniques.
+
+Bonus:
+Implemented a routing function to classify queries into math, legal, or general.
+
+The system is clean, modular, and easy to extend.
