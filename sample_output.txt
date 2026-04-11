@@ -1,0 +1,8 @@
+Query: AI healthcare
+
+Retrieved:
+Category: AI
+Summary: AI is transforming industries. AI is used in healthcare.
+
+Accuracy: 1.0
+Route: Math
